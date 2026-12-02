@@ -1,0 +1,5 @@
+# Northfold Interactive authorized ad sellers
+# Bastion Bloom (AdMob, northfoldinteractive account)
+google.com, pub-7524644559061397, DIRECT, f08c47fec0942fa0
+# CFC Vip (AdMob)
+google.com, pub-7377034367082354, DIRECT, f08c47fec0942fa0
